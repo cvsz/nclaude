@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "provider": "Google Gemini",
+  "normalization": "Remove exactly one leading legacy 'gemini/' prefix before passing the ID to Gemini API.",
+  "models": [
+    {
+      "rank": 1,
+      "legacy_id": "gemini/gemini-1.5-pro"
+    },
+    {
+      "rank": 2,
+      "legacy_id": "gemini/gemini-1.5-flash"
+    },
+    {
+      "rank": 3,
+      "legacy_id": "gemini/gemini-1.5-flash-8b"
+    },
+    {
+      "rank": 4,
+      "legacy_id": "gemini/gemini-2.0-flash-exp"
+    },
+    {
+      "rank": 5,
+      "legacy_id": "gemini/gemini-2.0-pro-exp"
+    },
+    {
+      "rank": 6,
+      "legacy_id": "gemini/gemini-2.5-pro-exp"
+    },
+    {
+      "rank": 7,
+      "legacy_id": "gemini/gemini-2.5-flash-exp"
+    }
+  ]
+}
