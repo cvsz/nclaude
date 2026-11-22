@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "provider": "OpenCode",
+  "normalization": "Remove exactly one leading legacy 'opencode/' prefix.",
+  "models": [
+    {
+      "rank": 1,
+      "legacy_id": "opencode/opencode-coder"
+    },
+    {
+      "rank": 2,
+      "legacy_id": "opencode/general-purpose"
+    },
+    {
+      "rank": 3,
+      "legacy_id": "opencode/code-reviewer"
+    }
+  ]
+}
