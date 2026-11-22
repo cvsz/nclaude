@@ -104,3 +104,7 @@ class ProviderAdaptor(abc.ABC):
             else f"os.environ/{self.env_key_prefix}_API_KEY_{i + 1:02d}"
             for i in range(len(keys))
         )
+
+    def _get_normalization_doc(self) -> str:
+        """Get normalization documentation for the provider."""
+        return f"Remove exactly one leading legacy '{self.provider_name}/' prefix before passing the ID to {self.display_name} API."
