@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "provider": "OpenRouter",
+  "normalization": "Remove exactly one leading legacy 'openrouter/' prefix before passing the ID to OpenRouter API.",
+  "models": [
+    {
+      "rank": 1,
+      "legacy_id": "openrouter/anthropic/claude-3.5-sonnet"
+    },
+    {
+      "rank": 2,
+      "legacy_id": "openrouter/anthropic/claude-3.5-haiku"
+    },
+    {
+      "rank": 3,
+      "legacy_id": "openrouter/anthropic/claude-3-opus"
+    },
+    {
+      "rank": 4,
+      "legacy_id": "openrouter/google/gemini-pro-1.5"
+    },
+    {
+      "rank": 5,
+      "legacy_id": "openrouter/google/gemini-flash-1.5"
+    },
+    {
+      "rank": 6,
+      "legacy_id": "openrouter/meta-llama/llama-3.1-405b-instruct"
+    },
+    {
+      "rank": 7,
+      "legacy_id": "openrouter/meta-llama/llama-3.1-70b-instruct"
+    },
+    {
+      "rank": 8,
+      "legacy_id": "openrouter/mistralai/mistral-large"
+    },
+    {
+      "rank": 9,
+      "legacy_id": "openrouter/openai/gpt-4o"
+    },
+    {
+      "rank": 10,
+      "legacy_id": "openrouter/openai/gpt-4o-mini"
+    }
+  ]
+}
