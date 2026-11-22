@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "provider": "KiloCode",
+  "normalization": "Remove exactly one leading legacy 'kilocode/' prefix.",
+  "models": [
+    {
+      "rank": 1,
+      "legacy_id": "kilocode/kilocode-coder"
+    },
+    {
+      "rank": 2,
+      "legacy_id": "kilocode/general-purpose"
+    },
+    {
+      "rank": 3,
+      "legacy_id": "kilocode/code-reviewer"
+    }
+  ]
+}
