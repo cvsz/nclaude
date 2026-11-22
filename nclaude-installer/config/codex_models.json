@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "provider": "OpenAI Codex",
+  "normalization": "Remove exactly one leading legacy 'codex/' prefix.",
+  "models": [
+    {
+      "rank": 1,
+      "legacy_id": "codex/codex-1"
+    },
+    {
+      "rank": 2,
+      "legacy_id": "codex/codex-mini"
+    },
+    {
+      "rank": 3,
+      "legacy_id": "codex/gpt-4o"
+    },
+    {
+      "rank": 4,
+      "legacy_id": "codex/gpt-4o-mini"
+    }
+  ]
+}
