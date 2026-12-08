@@ -1,0 +1,7 @@
+# nclaude Dashboard - Python Backend Dependencies
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+aiohttp>=3.9.0
+psutil>=5.9.0
+pyyaml>=6.0.1
+python-multipart>=0.0.6

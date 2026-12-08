@@ -17,8 +17,8 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-from scripts.providers.nvidia_nim import NvidiaNimAdaptor
 from scripts.providers.base import ModelInfo, ProbeResult
+from scripts.providers.nvidia_nim import NvidiaNimAdaptor
 
 # Backward compatibility: expose functions at module level for existing tests
 _adaptor = NvidiaNimAdaptor()

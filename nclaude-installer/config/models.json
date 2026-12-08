@@ -5,27 +5,27 @@
   "models": [
     {
       "rank": 1,
-      "legacy_id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
+      "legacy_id": "nvidia/bigcode/starcoder2-15b"
     },
     {
       "rank": 2,
-      "legacy_id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+      "legacy_id": "nvidia/fastino/gliner2-pii"
     },
     {
       "rank": 3,
-      "legacy_id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+      "legacy_id": "nvidia/google/gemma-3-12b-it"
     },
     {
       "rank": 4,
-      "legacy_id": "nvidia/z-ai/glm-5.3-flash"
+      "legacy_id": "nvidia/google/gemma-3-4b-it"
     },
     {
       "rank": 5,
-      "legacy_id": "nvidia/deepseek-ai/deepseek-v4.1-flash"
+      "legacy_id": "nvidia/google/gemma-4-31b-it"
     },
     {
       "rank": 6,
-      "legacy_id": "nvidia/poolside/laguna-xs-2.1"
+      "legacy_id": "nvidia/meta/muse-glimmer-30b"
     },
     {
       "rank": 7,
@@ -33,31 +33,107 @@
     },
     {
       "rank": 8,
-      "legacy_id": "nvidia/stepfun-ai/step-5-preview"
+      "legacy_id": "nvidia/mistralai/mistral-large-4-1t-a52b"
     },
     {
       "rank": 9,
-      "legacy_id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+      "legacy_id": "nvidia/moonshotai/kimi-k3.1-pro"
     },
     {
       "rank": 10,
-      "legacy_id": "nvidia/google/gemma-4-31b-it"
+      "legacy_id": "nvidia/nvidia/ai-synthetic-video-detector"
     },
     {
       "rank": 11,
-      "legacy_id": "nvidia/openai/gpt-oss-20b"
+      "legacy_id": "nvidia/nvidia/cosmos-reason2-8b"
     },
     {
       "rank": 12,
-      "legacy_id": "nvidia/meta/muse-glimmer-30b"
+      "legacy_id": "nvidia/nvidia/embed-qa-4"
     },
     {
       "rank": 13,
-      "legacy_id": "nvidia/meta/llama-3.2-90b-vision-instruct"
+      "legacy_id": "nvidia/nvidia/ising-calibration-1.5-31b"
     },
     {
       "rank": 14,
-      "legacy_id": "nvidia/meta/llama-3.2-11b-vision-instruct"
+      "legacy_id": "nvidia/nvidia/llama-3.1-nemoguard-8b-topic-control"
+    },
+    {
+      "rank": 15,
+      "legacy_id": "nvidia/nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
+    },
+    {
+      "rank": 16,
+      "legacy_id": "nvidia/nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1"
+    },
+    {
+      "rank": 17,
+      "legacy_id": "nvidia/nvidia/llama-3.2-nv-embedqa-1b-v1"
+    },
+    {
+      "rank": 18,
+      "legacy_id": "nvidia/nvidia/nemotron-3-embed-1b"
+    },
+    {
+      "rank": 19,
+      "legacy_id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    {
+      "rank": 20,
+      "legacy_id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    },
+    {
+      "rank": 21,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-bolt-e4b"
+    },
+    {
+      "rank": 22,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-content-safety"
+    },
+    {
+      "rank": 23,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-embed-1b"
+    },
+    {
+      "rank": 24,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-embed-8b"
+    },
+    {
+      "rank": 25,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+    },
+    {
+      "rank": 26,
+      "legacy_id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
+    },
+    {
+      "rank": 27,
+      "legacy_id": "nvidia/nvidia/nv-embedqa-mistral-7b-v2"
+    },
+    {
+      "rank": 28,
+      "legacy_id": "nvidia/nvidia/nvclip"
+    },
+    {
+      "rank": 29,
+      "legacy_id": "nvidia/nvidia/riva-translate-4b-instruct-v2"
+    },
+    {
+      "rank": 30,
+      "legacy_id": "nvidia/poolside/laguna-xs-2.1"
+    },
+    {
+      "rank": 31,
+      "legacy_id": "nvidia/snowflake/arctic-embed-l"
+    },
+    {
+      "rank": 32,
+      "legacy_id": "nvidia/stepfun-ai/step-5-preview"
+    },
+    {
+      "rank": 33,
+      "legacy_id": "nvidia/z-ai/glm-5.3-flash"
     }
   ]
 }

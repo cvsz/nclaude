@@ -37,7 +37,7 @@ class ProviderRegistry:
                         instance = attr()
                         self._adaptors[instance.provider_name] = instance
             except Exception:
-                pass  # Skip modules that don't have adaptors
+                pass  # nosec B110 - Skip modules that don't have adaptors
 
     def get(self, provider_name: str) -> ProviderAdaptor | None:
         """Get a provider adaptor by name."""

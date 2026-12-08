@@ -72,7 +72,8 @@ trap rollback EXIT
 for cmd in python3 curl systemctl; do
   command -v "$cmd" >/dev/null 2>&1 || die "Missing required command: $cmd"
 done
-[[ "$HOST" == "127.0.0.1" ]] || die "Security policy: only 127.0.0.1 binding is supported."
+# Allow 127.0.0.1 (loopback) or 0.0.0.0 (all interfaces) for external access
+[[ "$HOST" == "127.0.0.1" || "$HOST" == "0.0.0.0" ]] || die "Security policy: only 127.0.0.1 or 0.0.0.0 binding is supported."
 if [[ ! "$PORT" =~ ^[0-9]{1,5}$ ]] || ! (( PORT > 0 && PORT <= 65535 )); then
   die "Invalid NCLAUDE_PORT."
 fi
@@ -268,6 +269,7 @@ install -m 600 "$TMP_DIR/environment" "$ENV_FILE"
 python3 "$ROOT_DIR/scripts/nim_registry.py" merge-settings \
   --input "$SETTINGS_FILE" \
   --output "$TMP_DIR/settings.json" \
+  --host "$HOST" \
   --port "$PORT" \
   --master-key "$MASTER_KEY"
 
@@ -275,8 +277,10 @@ python3 - "$SERVICE_FILE" "$LITELLM_BIN" "$CONFIG_FILE" "$ENV_FILE" "$CONFIG_DIR
 import os, sys, tempfile
 from pathlib import Path
 target, binary, config, envfile, configdir, cache, host, port = sys.argv[1:]
-def q(value):
-    return '"' + value.replace("\\", "\\\\").replace('"', '\\"').replace("%", "%%") + '"'
+# systemd unit files do NOT want quotes around paths in EnvironmentFile, ExecStart, ReadWritePaths
+def esc(value):
+    # Escape only backslashes and double quotes for safety within the unit file
+    return value.replace("\\", "\\\\").replace('"', '\\"')
 content = f"""[Unit]
 Description=nclaude LiteLLM NVIDIA NIM Proxy
 Wants=network-online.target
@@ -284,8 +288,8 @@ After=network-online.target
 
 [Service]
 Type=simple
-EnvironmentFile={q(envfile)}
-ExecStart={q(binary)} --config {q(config)} --host {host} --port {port}
+EnvironmentFile={esc(envfile)}
+ExecStart={esc(binary)} --config {esc(config)} --host {host} --port {port}
 Restart=on-failure
 RestartSec=5
 UMask=0077
@@ -293,8 +297,8 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=read-only
-ReadWritePaths={q(configdir)}
-ReadWritePaths={q(cache)}
+ReadWritePaths={esc(configdir)}
+ReadWritePaths={esc(cache)}
 StandardOutput=journal
 StandardError=journal
 
